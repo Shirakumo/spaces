@@ -7,14 +7,14 @@
 (asdf:defsystem #:spaces
   :defsystem-depends-on (:radiance)
   :class "radiance:virtual-module"
-  :author "Nicolas Hafner <shinmera@tymoon.eu>"
-  :maintainer "Nicolas Hafner <shinmera@tymoon.eu>"
+  :author "Yukari Hafner <shinmera@tymoon.eu>"
+  :maintainer "Yukari Hafner <shinmera@tymoon.eu>"
   :version "0.0.0"
   :license "zlib"
   :description ""
-  :homepage "https://shirakumo.github.io/spaces/"
-  :bug-tracker "https://github.com/shirakumo/spaces/issues"
-  :source-control (:git "https://github.com/shirakumo/spaces.git")
+  :homepage "https://shirakumo.org/docs/spaces/"
+  :bug-tracker "https://shirakumo.org/project/spaces/issues"
+  :source-control (:git "https://shirakumo.org/project/spaces.git")
   :serial T
   :components ((:file "module")
                (:file "front"))
